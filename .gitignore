@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+1c_work/
+*.log
+*.dt
+*.1CD
